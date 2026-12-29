@@ -11,17 +11,17 @@ Vraag:
 Welke podcast zou jij vandaag luisteren?
 
 Opties:
-A) De Winterdag: Drie wiskundigen over het 'AI-genie'
-B) Hoe kijken ze vijf maanden later in Noord-Marokko terug op ‘Ceuta’?
-C) Van Rosalía tot IJsland: zijn we in 2026 anders naar muziek gaan luisteren?
-D) Dit was beursjaar 2026
+A) De Winterdag: Het nieuwe snoepen
+B) Egokwestie of ereschuld: Trump is nog niet klaar met Cuba
+C) Wat wil Trump bereiken met zijn aanval op Cuba?
+D) Wat wil Trump met Cuba?
 ```
 
 ## Oplossing
 
 ```
-A) De Dag (NOS): De Winterdag: Drie wiskundigen over het 'AI-genie' — https://podcast.npo.nl/file/de-dag/149653/de-winterdag-drie-wiskundigen-over-het-ai-genie.mp3?awCollectionid=feed-123-de-dag&awEpisodeid=feed-123-de-dag_episode-149653-WO_NOS_20380256
-B) Elke Dag (Volkskrant): Hoe kijken ze vijf maanden later in Noord-Marokko terug op ‘Ceuta’? — https://omny.fm/shows/de-volkskrant-elke-dag/hoe-kijken-ze-vijf-maanden-later-in-noord-marokko-terug-op-ceuta
-C) NRC Vandaag: Van Rosalía tot IJsland: zijn we in 2026 anders naar muziek gaan luisteren? — https://prfx.byspotify.com/e/op3.dev/e/rss.art19.com/episodes/07960100-9bf4-40f8-ac68-1cc99e48c2d8.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057
-D) Dagkoersen (FD): Dit was beursjaar 2026 — https://omny.fm/shows/fd-dagkoers/28122026-mixdown
+A) De Dag (NOS): De Winterdag: Het nieuwe snoepen — https://podcast.npo.nl/file/de-dag/150023/de-winterdag-het-nieuwe-snoepen.mp3?awCollectionid=feed-123-de-dag&awEpisodeid=feed-123-de-dag_episode-150023-WO_NOS_20381742
+B) Elke Dag (Volkskrant): Egokwestie of ereschuld: Trump is nog niet klaar met Cuba — https://omny.fm/shows/de-volkskrant-elke-dag/egokwestie-of-ereschuld-trump-is-nog-niet-klaar-met-cuba
+C) NRC Vandaag: Wat wil Trump bereiken met zijn aanval op Cuba? — https://prfx.byspotify.com/e/op3.dev/e/rss.art19.com/episodes/63dce705-3bcc-43a1-95d4-1a9ffa0ed4ad.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057
+D) Dagkoersen (FD): Wat wil Trump met Cuba? — https://omny.fm/shows/fd-dagkoers/wat-wil-trump-met-cuba
 ```
